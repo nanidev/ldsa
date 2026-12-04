@@ -5,6 +5,21 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-04
+
+### Added
+
+- **Delete files and folders.** Select items in the file manager, or everything shown, and delete them after a warning.
+- **Recycle bin.** Deleted files can be restored for 30 days. You can also delete for good or empty the bin.
+- **Chart readouts.** Hover or touch the Players and Server FPS charts on the Overview to see the exact value and time.
+- **Server issues filter.** Hide issues from vanilla or unknown sources to focus on your mods.
+- **Connecting to a VPS.** The install guide now explains how to open the web interface on a remote server.
+
+### Fixed
+
+- **Automations.** Unsaved changes are now clearly marked and kept when you switch pages.
+- **Charts.** The start and end labels now show the date, and small scales no longer repeat a number.
+
 ## [0.1.0] - 2026-12-04
 
 The first public release. LDSA is free for one server; supporter features are administration tools that need a license.
