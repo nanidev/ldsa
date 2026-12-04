@@ -40,7 +40,7 @@ Check your download against `SHA256SUMS` on the release page. Builds are not cod
 
 ## Free and supporter
 
-The free edition covers one server with all the core administration and every data-safety feature. A supporter license adds more than one server, the insights tools (cheat detection, moment replay, combat analytics, economy health and the weather director), automations (rules that remind, greet, notify and restart by themselves), audit log CSV export and Discord alerts, from 25 EUR per server and year with a lower price for each added server. See the [website](https://ldsa.site) for the price list.
+The free edition covers one server with all the core administration and every data-safety feature. A supporter license switches on the insights tools (cheat detection, moment replay, combat analytics, economy health and the weather director), automations (rules that remind, greet, notify and restart by themselves), audit log CSV export and Discord alerts on every server it covers. You buy one seat per server: a license for one server unlocks that server, a license for three unlocks three. Price: from 25 EUR per server and year, with a lower price for each added server. See the [website](https://ldsa.site) for the price list.
 
 A missing or expired license only switches the extras off; it never touches your data.
 

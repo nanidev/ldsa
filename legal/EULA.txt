@@ -11,8 +11,9 @@ Software.
 1.1 Free edition. The Software is free. We grant you a non-exclusive, non-transferable, worldwide, revocable license to
 install it on machines you control and to use it, including commercially, to administer one game server at a time.
 
-1.2 Supporter license. A license key unlocks the supporter features (for example more than one server, cheat detection and
-replay, audit export and Discord alerts) for the number of servers and the period named in the key. A key is a signed text that the Software
+1.2 Supporter license. A license key unlocks the supporter features (for example cheat detection and replay, automations, audit
+export and Discord alerts) on the number of servers, and for the period, named in the key. A key for one server unlocks them on one
+server; a key for more servers also lets you administer that many game servers at once. A key is a signed text that the Software
 checks on your machine. It is personal to the buyer. You may use it on the servers it covers and for the time it runs.
 
 1.3 The Software is licensed, not sold. We keep all rights that this agreement does not give you. The Software is

@@ -1,6 +1,6 @@
 # LDSA privacy notice
 
-Version 1.1, 3 December 2026. Controller: NaniDev, support@ldsa.site. This notice covers what we process when you visit our pages, buy a license, sign in with Discord, run a supporter license or use the optional update check. Address: Slandrov trg 21, 3310 Žalec, Slovenia.
+Version 1.2, 4 December 2026. Controller: NaniDev, support@ldsa.site. This notice covers what we process when you visit our pages, buy a license, sign in with Discord, run a supporter license or use the optional update check. Address: Slandrov trg 21, 3310 Žalec, Slovenia.
 
 ## The software itself
 

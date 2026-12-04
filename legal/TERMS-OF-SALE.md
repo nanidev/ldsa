@@ -4,7 +4,7 @@ Version 1.0, 3 December 2026. These terms apply when you buy a supporter license
 
 ## 1. What you buy
 
-A yearly subscription to a supporter license that covers the number of servers you choose at checkout. It unlocks administration features only (for example more than one server, cheat detection and replay, audit export and Discord alerts). It gives no advantage inside any game.
+A yearly subscription to a supporter license that covers the number of servers you choose at checkout. It unlocks administration features only (for example cheat detection and replay, automations, audit export and Discord alerts) on each server you license. It gives no advantage inside any game.
 
 The free edition stays free and is not affected by whether you subscribe.
 
