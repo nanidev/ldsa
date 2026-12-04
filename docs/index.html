@@ -330,13 +330,6 @@ dialog#lb img{max-width:96vw;max-height:92vh;width:auto;height:auto;border-radiu
 <figure class="shot"><img src="img/weather.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The weather director with presets and the game's current weather."></figure></div>
 </div>
 
-<div class="feature rev">
-<div class="copy"><span class="tag sup">Supporter</span><h3>Every server you license, in one place</h3>
-<p>One seat per server: a license for one server unlocks the supporter features on that server, a license for three unlocks three. Manage them all from one dashboard, local or remote. Link your key with Discord to see which servers it runs on and free a seat when you move a server. Discord alerts and audit log CSV export are included.</p>
-<p>Without a license, supporter pages say so plainly and point to where to activate. Nothing breaks and nothing is lost.</p></div>
-<div class="pair"><figure class="shot"><img src="img/license.webp" width="1124" height="488" loading="lazy" decoding="async" alt="The License card of a supporter edition showing the plan, servers in use and Discord link."></figure>
-<figure class="shot"><img src="img/license-free.webp" width="1124" height="728" loading="lazy" decoding="async" alt="The License card of the free edition with options to buy, sign in with Discord or paste a key."></figure></div>
-</div>
 </div></section>
 
 <section id="pricing"><div class="wrap">
@@ -388,9 +381,9 @@ dialog#lb img{max-width:96vw;max-height:92vh;width:auto;height:auto;border-radiu
 <table>
 <tr><th>Servers</th><th>Per server and year</th></tr>
 <tr><td>1st server</td><td>25.00 EUR</td></tr>
-<tr><td>Next 2 (servers 2 and 3)</td><td>23.00 EUR</td></tr>
-<tr><td>Next 3 (servers 4 to 6)</td><td>21.00 EUR</td></tr>
-<tr><td>Every server after that</td><td>19.00 EUR</td></tr>
+<tr><td>2nd server</td><td>23.00 EUR</td></tr>
+<tr><td>3rd server</td><td>21.00 EUR</td></tr>
+<tr><td>4th server and every one after</td><td>19.00 EUR</td></tr>
 </table>
 <p class="price-note">Yearly subscription, cancel any time. Taxes added at checkout where they apply. Full refund within 14 days. A missing or expired license only switches the extras off; your data and the free features are never touched.</p>
 <a class="btn flush" href="https://license.ldsa.site/buy">Buy a supporter license</a>
@@ -456,7 +449,7 @@ dialog#lb img{max-width:96vw;max-height:92vh;width:auto;height:auto;border-radiu
 <script>
 (function () {
   // Same price list as the table on this page: [servers in the tier, EUR per server and year]
-  var tiers = [[1, 25], [2, 23], [3, 21], [Infinity, 19]];
+  var tiers = [[1, 25], [1, 23], [1, 21], [Infinity, 19]];
   var range = document.getElementById('calc-n');
   if (range) {
     var total = document.getElementById('calc-total'), count = document.getElementById('calc-n-out');
