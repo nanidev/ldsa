@@ -1,0 +1,136 @@
+LDSA - Lightweight DayZ Server Admin
+END USER LICENSE AGREEMENT (EULA)
+Version 1.0, 3 December 2026
+
+This agreement is between you ("you") and NaniDev ("we", "us"), the publisher of LDSA - Lightweight DayZ Server Admin
+(the "Software"). By installing or using the Software you accept it. If you do not accept it, do not install or use the
+Software.
+
+1. WHAT YOU GET
+
+1.1 Free edition. The Software is free. We grant you a non-exclusive, non-transferable, worldwide, revocable license to
+install it on machines you control and to use it, including commercially, to administer one game server at a time.
+
+1.2 Supporter license. A license key unlocks the supporter features (for example more than one server, cheat detection and
+replay, audit export and Discord alerts) for the number of servers and the period named in the key. A key is a signed text that the Software
+checks on your machine. It is personal to the buyer. You may use it on the servers it covers and for the time it runs.
+
+1.3 The Software is licensed, not sold. We keep all rights that this agreement does not give you. The Software is
+closed source and the source code is not provided.
+
+2. WHAT YOU MAY NOT DO
+
+You may not, and may not let anyone else:
+(a) copy, sell, rent, lease, sublicense or redistribute the Software, except that you may keep backup copies for your own
+    use and may pass on the unmodified official download link;
+(b) share, publish, resell or trade license keys, or use a key on more servers than it covers;
+(c) bypass, disable, tamper with or forge the license check, the integrity check or the revocation list;
+(d) remove or change copyright, trademark or license notices;
+(e) reverse engineer, decompile or disassemble the Software, or try to extract its source code, except to the limited
+    extent that mandatory law allows this despite this restriction (for example to obtain information needed for
+    interoperability), and only after you have asked us for that information and we have not provided it in reasonable time;
+(f) use the Software to attack, disrupt or gain unauthorized access to any system, or in breach of the law.
+
+3. LICENSE KEYS, REVOCATION AND TAMPERING
+
+3.1 A key is verified on your machine against a signature. While a supporter key is installed, the Software also checks in
+with our license service about once a day (you can turn this off in the configuration with Licensing:OnlineCheck=false,
+see 3.5). The check sends the key, a random installation identifier, how many servers are enabled, the Software version
+and the operating system family. It sends no server names, server addresses, player data, logs or hardware identifiers. Our
+service records the network address the check arrives from, with the installation, for the purposes in 3.2 and in our privacy
+notice. The free edition sends nothing.
+
+3.2 We may revoke a key that was shared, leaked, obtained by fraud or refunded, or whose payment was reversed. Revocation
+reaches your installation through the daily check, through the optional update check, or through a revocation file you
+are given. The service also adds up the servers reported by all installations that use the same key. If a key is used on
+more servers than it covers, or is used from more places than it covers, we may look into it and ask you about it. If a key is used on
+more servers than it covers, the installation that exceeds the limit is told so with a signed message and the supporter
+features switch off on that installation until the use is within the limit or you buy more servers. A revoked, expired or
+invalid key switches the supporter features off. It never deletes your data and never switches off the free edition. If
+the license service cannot be reached, nothing is switched off.
+
+3.3 If the Software detects that it was modified, it falls back to the free edition. We may take legal action against
+unauthorized use, copying or distribution of the Software and keys.
+
+3.4 When a subscription ends, the key stays valid until the end of the period you paid for, plus a grace period of 14 days
+for late renewal payments.
+
+3.5 Accounts. You may sign in at our license service with a Discord account to see your keys, see which installations use
+them and remove an installation. We store your Discord user identifier and your verified email address for this. Anyone
+who holds a key can attach it to their account, so do not share keys. Where you must not call out from a machine, set
+Licensing:OnlineCheck=false; the offline checks still apply, and you stay responsible for using a key only on the servers
+it covers (section 2).
+
+4. YOUR SERVERS, YOUR DATA, YOUR RESPONSIBILITY
+
+4.1 The Software runs on your machine. Your server settings, player records, logs and database stay there. We do not
+receive them. The Software sends no telemetry. Apart from the supporter license check in section 3.1, it makes outside
+connections only when you turn on a feature that needs one (for example the update check or Discord alerts).
+
+4.2 You are responsible for the security of the machine, the accounts you create in the Software, your backups, and for
+keeping your passwords and keys secret.
+
+4.3 The Software can kick and ban players and send commands to your game server. You decide how it is used and you are
+responsible for those decisions, for following the rules of the game and of the services involved, and for protecting the
+personal data of your players under the law that applies to you.
+
+4.4 Detections and recommendations the Software shows are aids. They can be wrong. Nothing is punished automatically;
+review them before you act.
+
+5. THIRD PARTIES
+
+DayZ and BattlEye are trademarks or products of their respective owners. The Software is an independent tool. It is not
+made, approved or endorsed by Bohemia Interactive or BattlEye, and it contains no game files or game assets. You must
+follow the terms of the game, of BattlEye and of any hosting provider you use. The Software uses open-source components
+that remain under their own licenses, which are listed in the documentation that comes with the Software.
+
+6. SUPPORTER FEATURES NEVER AFFECT GAMEPLAY
+
+Supporter features are administration tools only. We do not sell in-game items, advantages or access, and the license is
+not a way to buy any.
+
+7. UPDATES
+
+We may publish updates, fixes and new versions. We do not promise a release schedule or support for old versions; only the
+latest version receives fixes. Features may change between versions.
+
+8. NO WARRANTY
+
+To the extent the law allows, the Software is provided "as is", without a warranty of fitness for a particular purpose,
+uninterrupted operation or freedom from errors. Server administration involves risk; keep backups and test changes. Rights
+that you have by mandatory consumer law are not affected.
+
+9. LIMITATION OF LIABILITY
+
+9.1 To the extent the law allows, we are not liable for indirect or consequential loss, lost profit, lost game data, server
+downtime, banned or kicked players, or loss of reputation arising from use of the Software.
+
+9.2 Our total liability for any claim connected with the Software is limited to the amount you paid us for the license in
+the 12 months before the event that caused the claim.
+
+9.3 Nothing in this agreement limits liability for intent or gross negligence, for injury to life, body or health, or
+anything else that cannot be limited by law.
+
+10. TERMINATION
+
+You may stop using the Software at any time by uninstalling it. We may end this agreement if you materially breach it. When
+it ends, you must stop using the Software and delete your copies. Sections 2, 3.3, 5, 8, 9 and 12 continue to apply.
+
+11. CHANGES TO THIS AGREEMENT
+
+We may update this agreement for a new version of the Software. The agreement that comes with a version applies to that
+version. Continued use of a later version means you accept the agreement shipped with it. Changes that make things worse for
+a supporter during a paid period do not apply until the next renewal.
+
+12. LAW AND DISPUTES
+
+This agreement is governed by the law of the Republic of Slovenia, excluding its conflict-of-law rules. If you are a
+consumer, you keep the protection of the mandatory law of the country where you live, and you may bring a claim in the
+courts of your country of residence. For business customers the courts of Slovenia are responsible. If part of this
+agreement is invalid, the rest stays valid.
+
+13. WHO WE ARE
+
+NaniDev
+Support and legal contact: support@ldsa.site
+NaniDev, Slandrov trg 21, 3310 Žalec, Slovenia.

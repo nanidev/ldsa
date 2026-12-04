@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title description">
+  <title id="title">LDSA - Lightweight DayZ Server Admin</title>
+  <desc id="description">A rugged compass emblem with a north arrow and terminal prompt.</desc>
+  <defs>
+    <linearGradient id="background" x1="72" y1="48" x2="440" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#28312B"/>
+      <stop offset="1" stop-color="#141916"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="228" y1="42" x2="284" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8C17A"/>
+      <stop offset="1" stop-color="#78864B"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="88" fill="url(#background)"/>
+  <rect x="12" y="12" width="488" height="488" rx="78" fill="none" stroke="#39433A" stroke-width="2"/>
+
+  <g stroke="#DAD8C9" stroke-width="4" stroke-linecap="round" opacity=".8">
+    <line x1="292.6" y1="84" x2="296.8" y2="64.5"/>
+    <line x1="319.1" y1="91.9" x2="326.3" y2="73.2"/>
+    <line x1="344" y1="103.6" x2="354" y2="86.2"/>
+    <line x1="408.4" y1="168" x2="425.8" y2="158"/>
+    <line x1="420.1" y1="192.9" x2="438.8" y2="185.7"/>
+    <line x1="428" y1="219.4" x2="447.5" y2="215.2"/>
+    <line x1="428" y1="292.6" x2="447.5" y2="296.8"/>
+    <line x1="420.1" y1="319.1" x2="438.8" y2="326.3"/>
+    <line x1="408.4" y1="344" x2="425.8" y2="354"/>
+    <line x1="344" y1="408.4" x2="354" y2="425.8"/>
+    <line x1="319.1" y1="420.1" x2="326.3" y2="438.8"/>
+    <line x1="292.6" y1="428" x2="296.8" y2="447.5"/>
+    <line x1="219.4" y1="428" x2="215.2" y2="447.5"/>
+    <line x1="192.9" y1="420.1" x2="185.7" y2="438.8"/>
+    <line x1="168" y1="408.4" x2="158" y2="425.8"/>
+    <line x1="103.6" y1="344" x2="86.2" y2="354"/>
+    <line x1="91.9" y1="319.1" x2="73.2" y2="326.3"/>
+    <line x1="84" y1="292.6" x2="64.5" y2="296.8"/>
+    <line x1="84" y1="219.4" x2="64.5" y2="215.2"/>
+    <line x1="91.9" y1="192.9" x2="73.2" y2="185.7"/>
+    <line x1="103.6" y1="168" x2="86.2" y2="158"/>
+    <line x1="168" y1="103.6" x2="158" y2="86.2"/>
+    <line x1="192.9" y1="91.9" x2="185.7" y2="73.2"/>
+    <line x1="219.4" y1="84" x2="215.2" y2="64.5"/>
+  </g>
+
+  <circle cx="256" cy="256" r="156" fill="none" stroke="#DAD8C9" stroke-width="13"/>
+  <circle cx="256" cy="256" r="137" fill="none" stroke="#59634C" stroke-width="2" opacity=".85"/>
+
+
+
+  <g stroke="#DAD8C9" stroke-width="8" stroke-linecap="round" opacity=".9">
+    <line x1="368" y1="256" x2="401" y2="256"/>
+    <line x1="256" y1="368" x2="256" y2="401"/>
+        <line x1="256" y1="115" x2="256" y2="401"/>
+    <line x1="111" y1="256" x2="144" y2="256"/>
+    <line x1="335" y1="177" x2="358" y2="154"/>
+    <line x1="335" y1="335" x2="358" y2="358"/>
+    <line x1="177" y1="335" x2="154" y2="358"/>
+    <line x1="177" y1="177" x2="154" y2="154"/>
+  </g>
+  <circle cx="256" cy="256" r="106" fill="#202720" stroke="#78864B" stroke-width="10" filter="url(#shadow)"/>
+  <circle cx="256" cy="256" r="91" fill="none" stroke="#394439" stroke-width="2"/>
+
+  <g fill="#E6E2D2">
+    <path d="M197 214 213 198 269 254 213 310 197 294 237 254Z"/>
+    <rect x="258" y="289" width="59" height="19" rx="3"/>
+  </g>
+</svg>
