@@ -278,6 +278,8 @@ An admin tool sits next to your server's most sensitive controls, so trust is th
 2. Install, open LDSA, and sign in as `owner` with the password in `first-run-owner.txt` in the data folder. Change it right away.
 3. Let the wizard install DayZ for you, or point it at the server you already run.
 
+On a VPS the panel is only reachable from the server itself. From your PC run `ssh -L 5057:127.0.0.1:5057 user@your-server`, keep it open, and browse to `http://127.0.0.1:5057`. No firewall change or certificate needed.
+
 Builds are not code signed yet, so Windows SmartScreen may show a warning on first run. The archive contains the full guides under `docs/`, starting with `docs/INSTALL.md`.
 
 ## Questions
