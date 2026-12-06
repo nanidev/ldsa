@@ -5,6 +5,12 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-06
+
+### Fixed
+
+- **Restart after adding a server (Windows service).** Choosing "Restart" after setting up a server stopped LDSA and left it stopped. It now starts again by itself a few seconds later.
+
 ## [0.2.1] - 2026-12-06
 
 ### Added
