@@ -5,6 +5,25 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-06
+
+### Added
+
+- **Start command and mods on the config page.** For a server LDSA starts, the config page shows the start command the next start uses, with sensitive values hidden, plus the mod list.
+- **Bridge mod toggle.** For a server LDSA starts, "Turn on bridge mod" installs the bridge mod that ships with LDSA and connects it to LDSA automatically. "Turn off bridge mod" removes it. Nothing needs typing. A restart of the game server is needed after turning it on or off.
+- **Mod list on the config page.** For a server LDSA starts, a Mods card lists the mods found in the server folder. Tick the mods the next start should load, and label each one Client and server (players download it) or Server only (players do not need it). Mods load in the order they were ticked. Mods in the start command but missing from the folder are marked Not found and can be unticked. The bridge mod keeps its own switch. Steam Workshop mods are not downloaded by LDSA.
+
+### Fixed
+
+- **RCON never started on servers LDSA set up.** BattlEye could not find its settings, so RCON timed out while the game ran. LDSA now points the game at them on each start when needed. Servers set up earlier get this on their next start; no re-adding needed. Restart the game server for the change to take effect.
+- **Bridge connection failed when LDSA ran on a non-default port.** The bridge now connects to LDSA on the port it actually uses. Servers set up before this fix get it on their next start.
+- **Server FPS missing because the bridge was out of date.** Every start now refreshes the bridge mod's settings and, when the game is not running, its files. A new release's bridge files reach the server on a full stop and start, not on Restart.
+- **RCON kept reconnecting after Stop.** LDSA now keeps RCON connected only while the game is starting, running, or stopping. After Stop, it closes the connection and stops retrying until the server starts again. A server LDSA does not start itself has RCON off until it is started.
+- **"Not allowed to write serverDZ.cfg" for a file the server has open.** While the game runs, it keeps the config file open, so LDSA could not save it and blamed permissions. The config page now says the file is open in another program, and the save is refused with that reason. Stop the server to edit it.
+- **Bridge mod reported as missing while it was connected.** The Server FPS chart said to install the bridge mod even when the bridge was connected. It now says frame data is on its way, and the install hint appears only when the bridge is not connected.
+- **Bridge files copied over a running game.** When LDSA restarted and took over a game that was already running, the start-time refresh tried to copy the bridge files while the game held them. It now checks for a running game before adoption and skips the copy.
+- **A stuck server showed as Running.** The status only checked that the game process existed. A process that never answered RCON now shows "Starting" for up to five minutes after launch, then "Not responding", with a notice to check the server log and restart it. Restart stays available; nothing restarts automatically.
+
 ## [0.2.2] - 2026-12-06
 
 ### Fixed
