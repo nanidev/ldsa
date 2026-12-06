@@ -5,6 +5,20 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-06
+
+### Added
+
+- **Copy buttons.** Copy a player's Steam64 id or BattlEye GUID with one click.
+- **Page names in the browser tab.** The tab shows which page is open, so several LDSA tabs are easy to tell apart.
+- **Sign-in hint.** The sign-in page now says where to find the one-time owner password on a new install.
+- **Easier new-version notice.** It is still off by default, but now needs only one setting to turn on, Settings shows whether it is on, and the Windows installer has an unticked option for it.
+
+### Fixed
+
+- **Windows installer.** The "show the one-time owner password" option on the last page failed with a permission error. It now opens the file with administrator rights.
+- **Windows installer without the service.** Starting LDSA from the Start menu could not write to its data folder. The account that ran the setup now has access to it.
+
 ## [0.2.0] - 2026-12-04
 
 ### Added
