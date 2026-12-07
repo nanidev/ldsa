@@ -5,6 +5,19 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-07
+
+### Added
+
+- **A new look, with light and dark themes.** The whole app has been redesigned: cleaner layouts, clearer text, refreshed buttons, badges, tables and dialogs. A switch at the bottom of the sidebar picks Match system (the new default), Light or Dark, and remembers your choice. Maps stay dark in both themes, Mods has its own icon, and small screens fit better.
+- **Workshop mods.** Connect your Steam account in the app, then install and update Steam Workshop mods without leaving LDSA. Downloads can finish while the server is running and are installed when it is stopped. You can also turn on automatic update checks, off by default. LDSA never restarts your server by itself, and a downloaded mod is not turned on until you tick it.
+- **One Mods page.** Mods, the Steam account and Workshop now share a single page. Mods are grouped into those loading at the next start and those installed but not loading, each labelled as Workshop managed or not. You can uninstall a mod from the page, and the Steam card shows who is signed in.
+
+### Fixed
+
+- **Buttons showed garbled characters while working.** Install now and Discard now show a proper ellipsis.
+- **Removing or discarding a mod could fail on some Linux installs.** It now works as expected.
+
 ## [0.2.4] - 2026-12-07
 
 ### Fixed

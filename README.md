@@ -42,6 +42,7 @@ Runs on your own machine. Keeps your data there. Never touches gameplay.
 | **Spawn zone editor** | Move player spawns, infected, animals, heli crashes and gas zones on the map, with undo and live checks. |
 | **Activity map** | Drawn from your own mission files: buildings, territories, spawns and heat maps. No game assets bundled. |
 | **Stability tools** | Process control with a restart budget, verified backups, a script error monitor and a performance advisor. |
+| **Workshop mods** | Install and update Steam Workshop mods from the app, and see what loads at the next start. |
 | **Safe by design** | Roles enforced on the server, a full audit log, secrets never shown. The free edition sends nothing. |
 | **Up in minutes** | A built-in DayZ server installer, a setup wizard that finds your server, and a short guided tour. |
 
@@ -161,6 +162,24 @@ They advise; nothing acts on its own.
 </table>
 
 Verified database backups run on a schedule, and data safety is never behind a paywall.
+
+### Workshop mods, in one place
+
+<table>
+<tr>
+<td width="40%" valign="top">
+
+Install and update Steam Workshop mods without leaving LDSA, see which mods load at the next start, and remove the ones you no longer want.
+
+- Downloads can finish while the server runs and are installed when it stops
+- Optional automatic update checks, off by default
+- Your server is never restarted for you
+- A light or dark look, or follow your system
+
+</td>
+<td width="60%"><img src="docs/img/mods.webp" alt="The Mods page with the Steam account, Workshop install box and mods grouped by whether they load at the next start"></td>
+</tr>
+</table>
 
 <br>
 

@@ -17,7 +17,7 @@
 <meta name="twitter:image" content="https://ldsa.site/img/og.png">
 <link rel="canonical" href="https://ldsa.site/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LDSA - Lightweight DayZ Server Admin","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux","softwareVersion":"0.2.4","author":{"@type":"Organization","name":"NaniDev"},"offers":{"@type":"AggregateOffer","priceCurrency":"EUR","lowPrice":"0","highPrice":"25","offerCount":"2"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LDSA - Lightweight DayZ Server Admin","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Linux","softwareVersion":"0.3.0","author":{"@type":"Organization","name":"NaniDev"},"offers":{"@type":"AggregateOffer","priceCurrency":"EUR","lowPrice":"0","highPrice":"25","offerCount":"2"}}</script>
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preload" as="image" href="img/dashboard.webp" type="image/webp" fetchpriority="high">
 <style>
@@ -261,7 +261,7 @@ nav a.cta{border-radius:.4rem;font-family:var(--mono);font-size:.85rem}
 <header class="top"><div class="wrap"><nav>
 <a class="brand" href="#top"><img src="logo.svg" alt="">LDSA</a>
 <a href="#tour">Get started</a><a href="#features">Features</a><a href="#supporter">Supporter</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
-<span class="stamp">v0.2.4</span>
+<span class="stamp">v0.3.0</span>
 <a class="cta" href="https://github.com/nanidev/ldsa/releases/latest">Download</a>
 </nav></div></header>
 
@@ -272,7 +272,7 @@ nav a.cta{border-radius:.4rem;font-family:var(--mono);font-size:.85rem}
 <p class="lead">LDSA is a fast, stable admin panel for DayZ dedicated servers: live console, players and bans, a visual spawn zone editor, an activity map, cheat detection and automations. One small service, on your own machine.</p>
 <a class="btn" href="https://github.com/nanidev/ldsa/releases/latest">Download for Windows or Linux</a>
 <a class="btn alt" href="#features">See what it does</a>
-<p class="meta">Latest version 0.2.4 &middot; 64-bit Windows or Linux &middot; Sample data shown in all screenshots</p>
+<p class="meta">Latest version 0.3.0 &middot; 64-bit Windows or Linux &middot; Sample data shown in all screenshots</p>
 <div class="chips"><span><b>Installs DayZ</b> for you</span><span><b>Spawn zone</b> editor</span><span><b>Live</b> RCON console</span><span><b>Cheat</b> detections</span><span><b>Automations</b></span><span><b>Discord</b> alerts</span></div>
 <figure class="shot"><img src="img/dashboard.webp" width="1440" height="900" fetchpriority="high" alt="The LDSA dashboard: three servers with live status, players now, server frame rate, ping, uptime and open detections, with charts of players and frame rate over the last day."></figure>
 <div class="statbar">
@@ -328,14 +328,14 @@ nav a.cta{border-radius:.4rem;font-family:var(--mono);font-size:.85rem}
 <div class="copy"><span class="tag free">Free</span><h3>An activity map drawn from your own server</h3>
 <p>Building density, infected territories, player spawns, heli crashes, gas zones and town names come straight from your mission files, with heat maps of kills, deaths and placements on top.</p>
 <ul><li>Built from the files your server already has, nothing to upload</li><li>Add the optional bridge mod for a terrain survey, or use your own map image</li><li>No game assets are bundled or redistributed</li></ul></div>
-<figure class="shot"><img src="img/activity-map.webp" width="1124" height="835" loading="lazy" decoding="async" alt="The activity map of Chernarus showing building density, infected zones and town names, with a list of hot spots beside it."></figure>
+<figure class="shot"><img src="img/activity-map.webp" width="1116" height="807" loading="lazy" decoding="async" alt="The activity map of Chernarus showing building density, infected zones and town names, with a list of hot spots beside it."></figure>
 </div>
 
 <div class="feature rev">
 <div class="copy"><span class="tag free">Free</span><h3>Edit spawn zones on the map</h3>
 <p>Move where new players spawn, where infected and animals live, where heli crashes and convoys may appear, and where the gas zones are.</p>
 <ul><li>Drag markers, resize territories or type exact numbers, with undo</li><li>Checks as you edit: a save with errors is refused, warnings never block</li><li>Files are backed up before every save, and anything the editor does not know is kept</li></ul></div>
-<figure class="shot"><img src="img/spawn-zones.webp" width="1124" height="949" loading="lazy" decoding="async" alt="The spawn zone editor showing infected territories as circles on the Chernarus map with a list of zones and their settings."></figure>
+<figure class="shot"><img src="img/spawn-zones.webp" width="1116" height="949" loading="lazy" decoding="async" alt="The spawn zone editor showing infected territories as circles on the Chernarus map with a list of zones and their settings."></figure>
 </div>
 
 <div class="feature">
@@ -357,6 +357,13 @@ nav a.cta{border-radius:.4rem;font-family:var(--mono);font-size:.85rem}
 <p>Owner, Admin, Moderator and Viewer, enforced on the server. Every change lands in the audit log. Verified database backups run on a schedule, and data safety is never behind a paywall.</p></div>
 <div class="pair"><figure class="shot"><img src="img/users.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The Users page with roles and permissions."></figure>
 <figure class="shot"><img src="img/operations.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The restarts and messages page with a restart countdown and broadcast message."></figure></div>
+</div>
+
+<div class="feature rev">
+<div class="copy"><span class="tag free">Free</span><h3>Workshop mods, in one place</h3>
+<p>Install and update Steam Workshop mods without leaving LDSA, see which mods load at the next start, and remove the ones you no longer want. Choose a light or dark look, or let LDSA follow your system.</p>
+<ul><li>Downloads can finish while the server runs and are installed when it stops</li><li>Optional automatic update checks, off by default</li><li>Your server is never restarted for you</li></ul></div>
+<figure class="shot"><img src="img/mods.webp" width="1440" height="900" loading="lazy" decoding="async" alt="The Mods page with the Steam account, Workshop install box and mods grouped by whether they load at the next start."></figure>
 </div>
 </div></section>
 
@@ -387,7 +394,7 @@ nav a.cta{border-radius:.4rem;font-family:var(--mono);font-size:.85rem}
 <div class="feature rev">
 <div class="copy"><span class="tag sup">Supporter</span><h3>Combat analytics</h3>
 <p>See where hits land, player against player and zombies against players, and compare any player with the server as a whole.</p></div>
-<figure class="shot"><img src="img/hit-zones.webp" width="1124" height="498" loading="lazy" decoding="async" alt="Where hits land: body charts comparing player against player and zombie against player hits."></figure>
+<figure class="shot"><img src="img/hit-zones.webp" width="1116" height="511" loading="lazy" decoding="async" alt="Where hits land: body charts comparing player against player and zombie against player hits."></figure>
 </div>
 
 <div class="feature">
@@ -495,7 +502,7 @@ nav a.cta{border-radius:.4rem;font-family:var(--mono);font-size:.85rem}
 <div>
 <h3>Windows</h3>
 <ol>
-<li>Download <code>dayz-server-admin-0.2.4-win-x64-setup.exe</code> from the <a href="https://github.com/nanidev/ldsa/releases/latest">latest release</a>.</li>
+<li>Download <code>dayz-server-admin-0.3.0-win-x64-setup.exe</code> from the <a href="https://github.com/nanidev/ldsa/releases/latest">latest release</a>.</li>
 <li>Run it. Pick a folder, a port, and whether to run LDSA as a Windows service.</li>
 <li>Open LDSA from the Start menu, sign in as <code>owner</code> with the password in <code>first-run-owner.txt</code> in the data folder (the installer's last page opens it for you), and change it.</li>
 </ol>
