@@ -5,6 +5,12 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-07
+
+### Fixed
+
+- **Mod list could not be saved when the bridge was installed in `servermods`.** LDSA now recognizes that bridge path, no longer marks it as a missing mod, and avoids adding the bridge twice to the start command. Restart the game server to apply the corrected command.
+
 ## [0.2.3] - 2026-12-06
 
 ### Added
