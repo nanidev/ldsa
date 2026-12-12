@@ -5,6 +5,12 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-12
+
+### Fixed
+
+- **Common-place shortcuts on custom server layouts.** Mission and mod folders are now found under the configured DayZ working directory, not only directly under the server root.
+
 ## [0.3.0] - 2026-12-07
 
 ### Added
