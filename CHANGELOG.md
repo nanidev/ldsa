@@ -5,6 +5,12 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-14
+
+### Fixed
+
+- **Linux bridge FPS telemetry.** Server setup and access repair now give an existing bridge configuration to the LDSA service account with owner-only permissions and keep it that way during permission repairs. After upgrading an existing Linux install, run `sudo /opt/dayz-admin/setup-server.sh --repair-access --root <server-folder> --group <server-group>` once, then restart the game server. This repairs stale files without exposing the bridge secret to the shared server group.
+
 ## [0.4.0] - 2026-12-14
 
 ### Added
