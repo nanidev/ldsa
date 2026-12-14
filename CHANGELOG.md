@@ -5,6 +5,27 @@ the project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-14
+
+### Added
+
+- **Daily LDSA updates.** Checks for signed app updates once a day by default, with a switch in Settings. Supported Windows and Linux service installations install updates without stopping DayZ.
+- **DayZ server update controls.** See when an LDSA-managed server is behind and choose a manual or optional automatic update. Updates run only while the server is stopped and never interrupt a running game.
+
+### Improved
+
+- **Clearer server recovery.** The dashboard reports unexpected stops and recovery attempts, and distinguishes connection problems from a server that is still starting.
+- **Safer server handover.** Setup warns when another service already manages a server and requires an explicit handover, helping avoid duplicate launches.
+- **Linux server access.** Setup maintains access to the configured server's settings, saves and mod folders without changing their contents.
+
+### Fixed
+
+- **Mod removal during recovery.** A pending restart can be canceled before uninstalling, and managed mod folders remain accessible for removal when the game is stopped.
+
+### Notes
+
+- **DayZ server updates are a preview.** Update checks and installation have not yet been verified with a live Steam account and a real DayZ update. Back up your server before applying an update.
+
 ## [0.3.1] - 2026-12-12
 
 ### Fixed

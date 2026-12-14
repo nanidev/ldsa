@@ -15,7 +15,7 @@ Runs on your own machine. Keeps your data there. Never touches gameplay.
 
 [<img src="docs/img/dashboard.webp" alt="The LDSA dashboard with live server status, players, frame rate and detections" width="920">](https://ldsa.site)
 
-<sub>Windows and Linux (64-bit) &nbsp;&middot;&nbsp; one small service &nbsp;&middot;&nbsp; no telemetry in the free edition &nbsp;&middot;&nbsp; all screenshots show sample data</sub>
+<sub>Windows and Linux (64-bit) &nbsp;&middot;&nbsp; one small service &nbsp;&middot;&nbsp; no telemetry or server/player data collection &nbsp;&middot;&nbsp; all screenshots show sample data</sub>
 
 </div>
 
@@ -26,7 +26,7 @@ Runs on your own machine. Keeps your data there. Never touches gameplay.
 <table>
 <tr>
 <td width="25%" valign="top"><b>Light and stable</b><br><sub>One small service and one SQLite database. Bounded queues, a restart budget and verified backups keep it steady for months.</sub></td>
-<td width="25%" valign="top"><b>Yours alone</b><br><sub>It runs next to your server and keeps your data there. The free edition sends nothing and has no telemetry.</sub></td>
+<td width="25%" valign="top"><b>Yours alone</b><br><sub>It runs next to your server and keeps your data there. No telemetry or server/player data is sent to NaniDev; configured Discord alerts go to your webhook.</sub></td>
 <td width="25%" valign="top"><b>Safe by default</b><br><sub>Roles are enforced by the service, every change is audited and file access never leaves your server folder.</sub></td>
 <td width="25%" valign="top"><b>Admin side only</b><br><sub>Nothing in the game changes. No paid items, spawns or advantages, ever.</sub></td>
 </tr>
@@ -43,7 +43,8 @@ Runs on your own machine. Keeps your data there. Never touches gameplay.
 | **Activity map** | Drawn from your own mission files: buildings, territories, spawns and heat maps. No game assets bundled. |
 | **Stability tools** | Process control with a restart budget, verified backups, a script error monitor and a performance advisor. |
 | **Workshop mods** | Install and update Steam Workshop mods from the app, and see what loads at the next start. |
-| **Safe by design** | Roles enforced on the server, a full audit log, secrets never shown. The free edition sends nothing. |
+| **Stay current** | Daily signed app updates are on by default and can be turned off in Settings. Supported service installs apply them without restarting the DayZ server. |
+| **Safe by design** | Roles enforced on the server, a full audit log, secrets never shown. No server/player data is sent to NaniDev. |
 | **Up in minutes** | A built-in DayZ server installer, a setup wizard that finds your server, and a short guided tour. |
 
 ## Up and running in three steps
@@ -172,7 +173,7 @@ Verified database backups run on a schedule, and data safety is never behind a p
 Install and update Steam Workshop mods without leaving LDSA, see which mods load at the next start, and remove the ones you no longer want.
 
 - Downloads can finish while the server runs and are installed when it stops
-- Optional automatic update checks, off by default
+- Daily signed app updates, on by default and switchable in Settings
 - Your server is never restarted for you
 - A light or dark look, or follow your system
 
@@ -280,7 +281,7 @@ An admin tool sits next to your server's most sensitive controls, so trust is th
 | **Roles on the server** | Owner, Admin, Moderator and Viewer are enforced by the service itself, so hiding a button is never the only protection. |
 | **Confined to your server** | File access stays inside your server folder, and every save keeps a backup you can restore. |
 | **Secrets stay secret** | RCON passwords are read from your own files and are never displayed, logged or sent anywhere. |
-| **Local first** | It runs on your machine and keeps your data there. The free edition sends nothing and has no telemetry. |
+| **Local first** | It runs on your machine and keeps your data there. No server/player data is sent to NaniDev and there is no telemetry; daily update checks send no identifiers and can be disabled in Settings. |
 | **You make the call** | Detections show evidence and explain the innocent look-alikes. Nothing is banned automatically. |
 | **Admin side only** | Nothing here changes gameplay, and nothing in it is for sale in game. |
 
@@ -312,7 +313,7 @@ No. The console, players, bans, config, files, backups, spawn zone editor and ma
 <details>
 <summary><b>What leaves my machine?</b></summary>
 <br>
-The free edition sends nothing and has no telemetry. The update check and Discord alerts are off until you turn them on. A supporter license checks in about once a day so one license is not shared beyond the servers it covers; the privacy notice lists exactly what that check contains. The app never sends server names, server addresses, players or logs.
+The free edition sends no server or player data and has no telemetry. Its daily app update check is on by default, sends no identifiers and can be disabled in Settings; Discord alerts are off until you turn them on. A supporter license checks in about once a day so one license is not shared beyond the servers it covers; the privacy notice lists exactly what that check contains. The app never sends server names, server addresses, players or logs.
 </details>
 
 <details>

@@ -1,6 +1,6 @@
 LDSA - Lightweight DayZ Server Admin
 END USER LICENSE AGREEMENT (EULA)
-Version 1.0, 3 December 2026
+Version 1.1, 12 December 2026
 
 This agreement is between you ("you") and NaniDev ("we", "us"), the publisher of LDSA - Lightweight DayZ Server Admin
 (the "Software"). By installing or using the Software you accept it. If you do not accept it, do not install or use the
@@ -39,10 +39,10 @@ with our license service about once a day (you can turn this off in the configur
 see 3.5). The check sends the key, a random installation identifier, how many servers are enabled, the Software version
 and the operating system family. It sends no server names, server addresses, player data, logs or hardware identifiers. Our
 service records the network address the check arrives from, with the installation, for the purposes in 3.2 and in our privacy
-notice. The free edition sends nothing.
+notice. The free edition does not make this supporter license check or send license data.
 
 3.2 We may revoke a key that was shared, leaked, obtained by fraud or refunded, or whose payment was reversed. Revocation
-reaches your installation through the daily check, through the optional update check, or through a revocation file you
+reaches your installation through the daily license check, the daily app update check, or through a revocation file you
 are given. The service also adds up the servers reported by all installations that use the same key. If a key is used on
 more servers than it covers, or is used from more places than it covers, we may look into it and ask you about it. If a key is used on
 more servers than it covers, the installation that exceeds the limit is told so with a signed message and the supporter
@@ -65,8 +65,9 @@ it covers (section 2).
 4. YOUR SERVERS, YOUR DATA, YOUR RESPONSIBILITY
 
 4.1 The Software runs on your machine. Your server settings, player records, logs and database stay there. We do not
-receive them. The Software sends no telemetry. Apart from the supporter license check in section 3.1, it makes outside
-connections only when you turn on a feature that needs one (for example the update check or Discord alerts).
+receive them. The Software sends no telemetry. Apart from the supporter license check in section 3.1, the daily app update
+check is on by default and can be disabled in Settings. It contacts the update feed and, when a newer release is found,
+GitHub release assets; see `legal/PRIVACY.md`. Discord alerts connect only to the webhook you configure.
 
 4.2 You are responsible for the security of the machine, the accounts you create in the Software, your backups, and for
 keeping your passwords and keys secret.
@@ -93,7 +94,10 @@ not a way to buy any.
 7. UPDATES
 
 We may publish updates, fixes and new versions. We do not promise a release schedule or support for old versions; only the
-latest version receives fixes. Features may change between versions.
+latest version receives fixes. Features may change between versions. LDSA checks for app updates daily by default and, on
+supported Windows service and standard Linux systemd installations, can download and install vendor-signed updates
+automatically. The owner can disable these checks in Settings. Updates are signature-verified before installation and do
+not restart the DayZ game server. Other installation types may show a release notice for manual installation.
 
 8. NO WARRANTY
 

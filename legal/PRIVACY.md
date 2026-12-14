@@ -1,10 +1,10 @@
 # LDSA privacy notice
 
-Version 1.2, 4 December 2026. Controller: NaniDev, support@ldsa.site. This notice covers what we process when you visit our pages, buy a license, sign in with Discord, run a supporter license or use the optional update check. Address: Slandrov trg 21, 3310 Žalec, Slovenia.
+Version 1.3, 12 December 2026. Controller: NaniDev, support@ldsa.site. This notice covers what we process when you visit our pages, buy a license, sign in with Discord, run a supporter license or use the app update feature. Address: Slandrov trg 21, 3310 Žalec, Slovenia.
 
 ## The software itself
 
-LDSA runs on your machine. Your server settings, player records, chat and logs stay there; we do not receive them. The software sends **no telemetry**. The free edition connects to the outside only for features you switch on yourself. A supporter license adds one check, described below. The features you switch on are: the update check (it fetches `https://license.ldsa.site/feed.json` and sends nothing about you or your servers) and Discord alerts (they go to the Discord webhook you configure).
+LDSA runs on your machine. Your server settings, player records, chat and logs stay there; we do not receive them. The software sends **no telemetry**. The daily app update check is on by default and can be disabled in Settings. It fetches `https://license.ldsa.site/feed.json` without account, server or installation identifiers, cookies or credentials. If a newer release is available and automatic installation is supported by your service install, LDSA downloads its signed archive from GitHub release assets; GitHub receives the ordinary connection details (including your public IP address and a generic updater user agent). The archive signature is verified locally before installation. A supporter license adds a separate daily check, described below. Discord alerts go only to the webhook you configure.
 
 If you run LDSA for a community, you are the controller of your players' data (names, ids, IP addresses in logs). That is between you and your players; the software has retention settings that limit how long it keeps player events.
 
